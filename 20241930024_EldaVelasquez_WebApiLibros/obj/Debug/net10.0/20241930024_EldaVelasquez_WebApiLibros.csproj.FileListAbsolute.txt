@@ -1,0 +1,37 @@
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\QUINTO PERIODO\POO\I PARCIAL\Practicas\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.csproj.AssemblyReference.cache
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\QUINTO PERIODO\POO\I PARCIAL\Practicas\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\QUINTO PERIODO\POO\I PARCIAL\Practicas\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\bin\Debug\net10.0\appsettings.json
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\bin\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.staticwebassets.endpoints.json
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\bin\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.exe
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\bin\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.deps.json
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\bin\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.runtimeconfig.json
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\bin\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.dll
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\bin\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.pdb
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.csproj.AssemblyReference.cache
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.AssemblyInfoInputs.cache
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.AssemblyInfo.cs
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.csproj.CoreCompileInputs.cache
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\scopedcss\bundle\20241930024_EldaVelasquez_WebApiLibros.styles.css
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\20241930.3D1012A9.Up2Date
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.dll
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\refint\20241930024_EldaVelasquez_WebApiLibros.dll
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.pdb
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\20241930024_EldaVelasquez_WebApiLibros.genruntimeconfig.cache
+C:\Users\gabby\OneDrive\Documentos\ELDA\Gabriela UNAH\Apis\20241930024_EldaVelasquez_WebApiLibros\20241930024_EldaVelasquez_WebApiLibros\obj\Debug\net10.0\ref\20241930024_EldaVelasquez_WebApiLibros.dll
